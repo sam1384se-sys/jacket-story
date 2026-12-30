@@ -1,39 +1,67 @@
-# Jacket or Run — فرار از پزشکیان
+<p align="center"><a href="https://jacket.sam4.lol"><img src="docs/screenshots/banner.jpg" alt="Jacket or Run: Story Mode"></a></p>
 
-[Play in your browser](https://pezeshkian-game.neda1.paasta.app/) · [فارسی](README.fa.md) · [Contributing](CONTRIBUTING.md) · [Asset credits](ASSETS.md)
+<h1 align="center">Jacket or Run · فرار از پزشکیان</h1>
+
+<p align="center">
+  <a href="https://jacket.sam4.lol"><img alt="Play online" src="https://img.shields.io/badge/Play%20online-e0563c?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-Android.apk"><img alt="Android" src="https://img.shields.io/badge/Android-2f7a4a?style=for-the-badge&logo=android&logoColor=white"></a>
+  <a href="https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-Windows-setup.exe"><img alt="Windows" src="https://img.shields.io/badge/Windows-1f4f86?style=for-the-badge&logo=gitforwindows&logoColor=white"></a>
+  <a href="https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-PS4.zip"><img alt="PS4" src="https://img.shields.io/badge/PS4-17363f?style=for-the-badge&logo=playstation&logoColor=white"></a>
+</p>
+
+<p align="center"><a href="README.fa.md"><b>فارسی</b></a> · <a href="https://github.com/sam1384se-sys/jacket-story/releases">Downloads</a> · <a href="CONTRIBUTING.md">Contributing</a> · <a href="ASSETS.md">Asset credits</a></p>
+
+A first-person comedy horror game in the snow of an Iranian neighbourhood. You lit the heater, the inspector is at the door, and the way home is 16 chapters long.
 
 > [!NOTE]
-> This is an unofficial fork of [aivizheh/pezeshkian-game](https://github.com/aivizheh/pezeshkian-game). It keeps the original round and adds a story mode of 16 chapters, about five hours long, in the streets behind the gate. [Play the story in your browser](https://jacket.sam4.lol).
+> This is an unofficial fork of [aivizheh/pezeshkian-game](https://github.com/aivizheh/pezeshkian-game). The original game is by **Amirhossein Avizheh — AiVizheh**. The story mode is by **Saman Asekhi — Saman Designer**. Every politician in it is a fictional caricature in a satire. No line is a real quotation.
 
-The original game is by **Amirhossein Avizheh — AiVizheh**. The story mode is by **Saman Asekhi — Saman Designer**.
+## Download
 
-![Your own gate and the snowy street behind it](docs/screenshots/story-street.jpg)
+| Device | File | How to install |
+| --- | --- | --- |
+| Any browser | [jacket.sam4.lol](https://jacket.sam4.lol) | Nothing to install |
+| Android 7 or newer | [JacketOrRun-Android.apk](https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-Android.apk) | Open the file and allow installs from this source |
+| Windows 10 or newer, 64 bit | [JacketOrRun-Windows-setup.exe](https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-Windows-setup.exe) | Run it. SmartScreen may warn, because the file is not signed: **More info**, then **Run anyway** |
+| PlayStation 4 that runs homebrew | [JacketOrRun-PS4.zip](https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-PS4.zip) | Unzip it. The Persian guide inside lists the steps |
+
+The installed versions hold the whole game and never use a network.
 
 ## Story mode
 
-- 16 chapters with scenes made for the game, eight endings and closing credits. Once the story is finished, every ending can be opened from the menu.
-- Every line is spoken in Persian, with synthetic voices.
-- The cold is a real threat: drink tea, or pick up one of thirty lost jackets.
-- A town map in place of an arrow, rooms with a gramophone where the story can be saved by hand, and a save after every step.
-- Up to several players on one device. Each has their own story, achievements and records.
-- Keyboard and mouse, touch, and PS4, PS5 or Xbox controllers.
-- Three levels of picture quality. The lowest is for old phones. The sharpness also follows the speed of the device.
+- **16 chapters, 8 endings**, scenes made for the game and closing credits. Once the story is finished, every ending can be opened from the menu.
+- **Every line is spoken in Persian**, with synthetic voices.
+- **The cold is a real threat.** Drink tea, or pick up one of thirty lost jackets.
+- **A town to explore**, with a map, hidden rooms, and gramophone rooms where the story can be saved by hand.
+- **Keyboard and mouse, touch, and PS4, PS5 or Xbox controllers.** Several players can share one device, each with their own achievements.
+- **Three levels of picture quality.** The lowest is for old phones.
 
-Every politician in it is a fictional caricature in a satire. No line is a real quotation.
+![Your own gate and the snowy street behind it](docs/screenshots/story-street.jpg)
 
-![The gate of the player's house, made in Blender](docs/screenshots/story-gate.jpg)
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/room-gramophone.jpg" alt="A gramophone room, where the story is saved"><br><sub>A gramophone room, where the story is saved</sub></td>
+    <td align="center" width="50%"><img src="docs/screenshots/room-teahouse.jpg" alt="The teahouse"><br><sub>The teahouse</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/room-nane.jpg" alt="Nane Goli's house"><br><sub>Nane Goli's house</sub></td>
+    <td align="center" width="50%"><img src="docs/screenshots/room-greenhouse.jpg" alt="The greenhouse"><br><sub>The greenhouse</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/room-school.jpg" alt="The school"><br><sub>The school</sub></td>
+    <td align="center" width="50%"><img src="docs/screenshots/room-bakery.jpg" alt="The bakery"><br><sub>The bakery</sub></td>
+  </tr>
+</table>
 
-### Offline apps
-
-Each contains the whole game and never uses a network.
+## Build the apps
 
 | App | Build |
 | --- | --- |
-| Android 7 or newer | [`apps/android/build.sh`](apps/android/build.sh) |
-| Windows 10 or newer, 64 bit | [`apps/windows/build.sh`](apps/windows/build.sh) |
-| PlayStation 4 with GoldHEN | [`apps/ps4/build.sh`](apps/ps4/build.sh) |
+| Android | [`apps/android/build.sh`](apps/android/build.sh) |
+| Windows | [`apps/windows/build.sh`](apps/windows/build.sh) |
+| PlayStation 4 | [`apps/ps4/build.sh`](apps/ps4/build.sh) |
 
-Each script says at its top what it needs. The signing key of the Android app is not in this repository. The PlayStation 4 package needs a console that already runs homebrew. It runs the game on [OrbisWeb](https://github.com/iHaiDeeZ/OrbisWeb) (GPL), and [`NOTICE.txt`](apps/ps4/NOTICE.txt) lists what was changed in it.
+Each script says at its top what it needs. The signing key of the Android app is not in this repository. The PlayStation 4 package runs the game on [OrbisWeb](https://github.com/iHaiDeeZ/OrbisWeb) (GPL), and [`NOTICE.txt`](apps/ps4/NOTICE.txt) lists what was changed in it.
 
 ### Story tests
 
@@ -47,6 +75,8 @@ node tests/pages.mjs                                     # turns every page in t
 node tests/pad.mjs house                                 # plays with a controller (house, street, raw)
 node tests/veil.mjs                                      # hidden houses change no picture
 ```
+
+## The original round
 
 On a freezing night in an Iranian home, the gas heater is your fastest way to get warm. It also brings the heating inspector to your door. **You have three seconds after ignition** before he starts coming inside.
 

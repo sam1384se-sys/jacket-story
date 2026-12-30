@@ -1,31 +1,66 @@
+<p align="center"><a href="https://jacket.sam4.lol"><img src="docs/screenshots/banner.jpg" alt="فرار از پزشکیان، حالت داستان"></a></p>
+
 <div dir="rtl" lang="fa">
 
-# فرار از پزشکیان — Jacket or Run
+<h1 align="center">فرار از پزشکیان</h1>
 
-[اجرای بازی در مرورگر](https://pezeshkian-game.neda1.paasta.app/) · [English](README.md) · [راهنمای مشارکت](CONTRIBUTING.md) · [منابع و مجوزها](ASSETS.md)
+<p align="center">
+  <a href="https://jacket.sam4.lol"><img alt="Play online" src="https://img.shields.io/badge/Play%20online-e0563c?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-Android.apk"><img alt="Android" src="https://img.shields.io/badge/Android-2f7a4a?style=for-the-badge&logo=android&logoColor=white"></a>
+  <a href="https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-Windows-setup.exe"><img alt="Windows" src="https://img.shields.io/badge/Windows-1f4f86?style=for-the-badge&logo=gitforwindows&logoColor=white"></a>
+  <a href="https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-PS4.zip"><img alt="PS4" src="https://img.shields.io/badge/PS4-17363f?style=for-the-badge&logo=playstation&logoColor=white"></a>
+</p>
+
+<p align="center"><a href="README.md"><b>English</b></a> · <a href="https://github.com/sam1384se-sys/jacket-story/releases">دانلودها</a> · <a href="CONTRIBUTING.md">راهنمای مشارکت</a> · <a href="ASSETS.md">منابع و مجوزها</a></p>
+
+یک بازی ترسناک و طنز اول‌شخص در برفِ یک محلهٔ ایرانی. بخاری را روشن کرده‌ای، بازرس پشت در است و تا صبح ۱۶ فصل راه مانده.
+
+> بازی اصلی کار **امیرحسین آویژه (AiVizheh)** است و [اینجاست](https://github.com/aivizheh/pezeshkian-game). این نسخه ادامه‌ای غیررسمی است و حالت داستانش را **سامان آسخی (Saman Designer)** ساخته. همهٔ شخصیت‌ها کاریکاتورند و همهٔ حرف‌ها ساختگی.
+
+## دانلود و نصب
+
+| دستگاه | فایل | نصب |
+| --- | --- | --- |
+| مرورگر | [jacket.sam4.lol](https://jacket.sam4.lol) | نصب نمی‌خواهد |
+| اندروید ۷ به بالا | [JacketOrRun-Android.apk](https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-Android.apk) | فایل را باز کن و اجازهٔ نصب از این منبع را بده |
+| ویندوز ۱۰ به بالا، ۶۴ بیتی | [JacketOrRun-Windows-setup.exe](https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-Windows-setup.exe) | اجرایش کن. اگر ویندوز هشدار داد: More info و بعد Run anyway |
+| PS4 با GoldHEN | [JacketOrRun-PS4.zip](https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-PS4.zip) | از حالت فشرده خارجش کن. راهنمای فارسی داخلش هست |
+
+نسخه‌های نصبی کل بازی را دارند و به اینترنت نیاز ندارند.
+
+## حالت داستان
+
+- **۱۶ فصل و ۸ پایان** با کات‌سین و تیتراژ. بعد از تمام شدن داستان، هر پایان از منو باز می‌شود.
+- **دوبلهٔ کامل فارسی** با صداهای مصنوعی.
+- **سرما جدی است:** چای بخور یا یکی از سی کاپشن گم‌شده را پیدا کن.
+- **یک محله برای گشتن** با نقشه، اتاق‌های مخفی و گرامافون‌خانه‌هایی برای ذخیرهٔ بازی.
+- **صفحه‌کلید و ماوس، لمس، و دستهٔ PS4 و PS5 و Xbox.** چند نفر روی یک دستگاه، هر کدام با تروفی‌های خودش.
+- **سه سطح کیفیت تصویر** که سبک‌ترینش برای گوشی‌های قدیمی است.
+
+![درِ خانه و کوچهٔ برفی پشت آن](docs/screenshots/story-street.jpg)
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/room-gramophone.jpg" alt="گرامافون‌خانه، جای ذخیرهٔ بازی"><br><sub>گرامافون‌خانه، جای ذخیرهٔ بازی</sub></td>
+    <td align="center" width="50%"><img src="docs/screenshots/room-teahouse.jpg" alt="قهوه‌خانه"><br><sub>قهوه‌خانه</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/room-nane.jpg" alt="خانهٔ ننه‌گلی"><br><sub>خانهٔ ننه‌گلی</sub></td>
+    <td align="center" width="50%"><img src="docs/screenshots/room-greenhouse.jpg" alt="گلخانه"><br><sub>گلخانه</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/room-school.jpg" alt="مدرسه"><br><sub>مدرسه</sub></td>
+    <td align="center" width="50%"><img src="docs/screenshots/room-bakery.jpg" alt="نانوایی"><br><sub>نانوایی</sub></td>
+  </tr>
+</table>
+
+## دور اصلی بازی
 
 یک شب یخبندان در خانه‌ای ایرانی گیر افتاده‌اید. بخاری گازی اتاق را گرم می‌کند، اما با روشن کردنش بازرس را هم خبر می‌کنید. از لحظه‌ای که بخاری برای اولین بار روشن می‌شود، فقط **سه ثانیه** تا ورود بازرس فرصت دارید.
 
 این بازی ترسناک و طنز اول‌شخص را **امیرحسین آویژه (AiVizheh)** ساخته است. متن‌ها و زیرنویس‌های بازی فارسی‌اند. بازرس گرمایش شخصیتی خیالی با چهره‌ای کاریکاتوری از مسعود پزشکیان است. تمام دیالوگ‌ها برای این بازی نوشته شده‌اند و نقل‌قول واقعی نیستند.
 
 ![بخاری روشن کنار پنجرهٔ یخ‌زده و پیام پیدا کردن کلید](docs/screenshots/desktop-ignition.jpg)
-
-> این نسخه یک ادامهٔ غیررسمی از [بازی اصلی امیرحسین آویژه](https://github.com/aivizheh/pezeshkian-game) است: داستانی ۱۶ فصلی و حدود پنج‌ساعته در کوچه‌های پشت در. [بازی در مرورگر](https://jacket.sam4.lol)
->
-> با ماوس و صفحه‌کلید، لمس، و دستهٔ PS4 و PS5 و Xbox بازی می‌شود. نسخهٔ آفلاین اندروید و ویندوز با [`apps/android/build.sh`](apps/android/build.sh) و [`apps/windows/build.sh`](apps/windows/build.sh) ساخته می‌شود و بستهٔ PS4 (با GoldHEN) با [`apps/ps4/build.sh`](apps/ps4/build.sh). همهٔ شخصیت‌ها کاریکاتور و همهٔ حرف‌ها ساختگی‌اند.
-
-## حالت داستان
-
-بازی اصلی کار **امیرحسین آویژه (AiVizheh)** است. حالت داستان را **سامان آسخی (Saman Designer)** اضافه کرده است.
-
-![درِ خانه و کوچهٔ برفی پشت آن](docs/screenshots/story-street.jpg)
-
-- ۱۶ فصل با کات‌سین، هشت پایان و تیتراژ. بعد از تمام شدن داستان، هر پایان از منو باز می‌شود.
-- همهٔ جمله‌ها دوبلهٔ فارسی دارند. صداها مصنوعی‌اند.
-- نقشهٔ محله، تروفی، چند بازیکن روی یک دستگاه، و اتاق‌های گرامافون برای ذخیرهٔ بازی.
-- سرما جدی است: چای بخورید یا یکی از سی کاپشن گم‌شده را پیدا کنید.
-
-![درِ خانه که با Blender ساخته شده](docs/screenshots/story-gate.jpg)
 
 ## چطور فرار کنیم؟
 
