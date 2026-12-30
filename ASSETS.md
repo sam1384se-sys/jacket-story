@@ -19,6 +19,7 @@ Third-party notices follow. Each third-party component below retains its own lic
 | House and alley | Three.js geometry and procedural material details created for this project. [Interior](src/house.ts), [alley](src/alley.ts), [flag and wall writing](src/testimony.ts), [props](src/remnants.ts). |
 | Music, cues and dialogue | Original browser synthesis in [synth.ts](src/synth.ts), [score.ts](src/score.ts) and [audio.ts](src/audio.ts). All dialogue is fictional and appears in Persian subtitles. There are no recorded or imitated voices. |
 | [README screenshots](docs/screenshots) | Frames captured from the deployed browser game with Playwright. |
+| [Page artwork](docs/page) | Clips captured from the game, and tiles and cards drawn in code for this repository. |
 
 ## Story mode additions
 
