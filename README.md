@@ -1,4 +1,4 @@
-<p align="center"><a href="https://jacket.sam4.lol"><img src="docs/screenshots/banner.jpg" alt="Jacket or Run: Story Mode"></a></p>
+<p align="center"><a href="https://jacket-story-2.neda1.paasta.app/"><img src="docs/screenshots/banner.jpg" alt="Jacket or Run: Story Mode"></a></p>
 
 <h1 align="center">Jacket or Run · فرار از پزشکیان</h1>
 
@@ -7,14 +7,14 @@
 <p align="center"><a href="README.fa.md"><b>🇮🇷 فارسی</b></a> &nbsp;·&nbsp; <a href="#supported-devices">Devices</a> &nbsp;·&nbsp; <a href="#story-mode">Story</a> &nbsp;·&nbsp; <a href="#controls">Controls</a> &nbsp;·&nbsp; <a href="https://github.com/sam1384se-sys/jacket-story/releases">All downloads</a></p>
 
 <p align="center">
-  <a href="https://jacket.sam4.lol"><img src="docs/page/get-web.png" width="152" alt="Play in the browser"></a>
-  <a href="https://jacket.sam4.lol"><img src="docs/page/get-ios.png" width="152" alt="Play on iPhone or iPad"></a>
+  <a href="https://jacket-story-2.neda1.paasta.app/"><img src="docs/page/get-web.png" width="152" alt="Play in the browser"></a>
+  <a href="https://jacket-story-2.neda1.paasta.app/"><img src="docs/page/get-ios.png" width="152" alt="Play on iPhone or iPad"></a>
   <a href="https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun_2.apk"><img src="docs/page/get-android.png" width="152" alt="Download for Android"></a>
   <a href="https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-Windows.zip"><img src="docs/page/get-windows.png" width="152" alt="Download for Windows"></a>
   <a href="https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-PS4-v16.zip"><img src="docs/page/get-ps4.png" width="152" alt="Download for PlayStation 4"></a>
 </p>
 
-<p align="center"><a href="https://jacket.sam4.lol"><img src="docs/page/demo.webp" width="100%" alt="Scenes from the game: the gate opens onto the snowy street, a truck comes round the corner, the baker lights his oven"></a></p>
+<p align="center"><a href="https://jacket-story-2.neda1.paasta.app/"><img src="docs/page/demo.webp" width="100%" alt="Scenes from the game: the gate opens onto the snowy street, a truck comes round the corner, the baker lights his oven"></a></p>
 
 > [!NOTE]
 > This is an unofficial fork of [aivizheh/pezeshkian-game](https://github.com/aivizheh/pezeshkian-game). The original game is by **Amirhossein Avizheh — AiVizheh**. The story mode is by **Saman Asekhi — Saman Designer**. Every politician in it is a fictional caricature in a satire. No line is a real quotation.
@@ -25,8 +25,8 @@
 
 | Device | Needs | Get it | Offline |
 | --- | --- | --- | :---: |
-| 🌐 **Windows, Mac, Linux** in a browser | Chrome, Edge, Firefox or Safari with WebGL 2 | [Play](https://jacket.sam4.lol) | — |
-| 📱 **iPhone and iPad** | iOS 15 or newer | [Play in Safari](https://jacket.sam4.lol), then Share → **Add to Home Screen** for full screen | — |
+| 🌐 **Windows, Mac, Linux** in a browser | Chrome, Edge, Firefox or Safari with WebGL 2 | [Play](https://jacket-story-2.neda1.paasta.app/) | — |
+| 📱 **iPhone and iPad** | iOS 15 or newer | [Play in Safari](https://jacket-story-2.neda1.paasta.app/), then Share → **Add to Home Screen** for full screen | — |
 | 🤖 **Android** | Android 7 or newer | [APK](https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun_2.apk) | ✅ |
 | 🪟 **Windows** | Windows 10 or newer, 64 bit | [ZIP](https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-Windows.zip) | ✅ |
 | 🎮 **PlayStation 4** | A console that runs GoldHEN | [ZIP with the pkg](https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-PS4-v16.zip) | ✅ |

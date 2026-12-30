@@ -1,4 +1,4 @@
-<p align="center"><a href="https://jacket.sam4.lol"><img src="docs/screenshots/banner.jpg" alt="فرار از پزشکیان، حالت داستان"></a></p>
+<p align="center"><a href="https://jacket-story-2.neda1.paasta.app/"><img src="docs/screenshots/banner.jpg" alt="فرار از پزشکیان، حالت داستان"></a></p>
 
 <div dir="rtl" lang="fa">
 
@@ -11,14 +11,14 @@
 </div>
 
 <p align="center">
-  <a href="https://jacket.sam4.lol"><img src="docs/page/get-web.png" width="152" alt="بازی در مرورگر"></a>
-  <a href="https://jacket.sam4.lol"><img src="docs/page/get-ios.png" width="152" alt="بازی روی آیفون و آیپد"></a>
+  <a href="https://jacket-story-2.neda1.paasta.app/"><img src="docs/page/get-web.png" width="152" alt="بازی در مرورگر"></a>
+  <a href="https://jacket-story-2.neda1.paasta.app/"><img src="docs/page/get-ios.png" width="152" alt="بازی روی آیفون و آیپد"></a>
   <a href="https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun_2.apk"><img src="docs/page/get-android.png" width="152" alt="دانلود اندروید"></a>
   <a href="https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-Windows.zip"><img src="docs/page/get-windows.png" width="152" alt="دانلود ویندوز"></a>
   <a href="https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-PS4-v16.zip"><img src="docs/page/get-ps4.png" width="152" alt="دانلود PS4"></a>
 </p>
 
-<p align="center"><a href="https://jacket.sam4.lol"><img src="docs/page/demo.webp" width="100%" alt="صحنه‌هایی از بازی: باز شدن در رو به کوچهٔ برفی، رسیدن وانت و نانوایی"></a></p>
+<p align="center"><a href="https://jacket-story-2.neda1.paasta.app/"><img src="docs/page/demo.webp" width="100%" alt="صحنه‌هایی از بازی: باز شدن در رو به کوچهٔ برفی، رسیدن وانت و نانوایی"></a></p>
 
 <div dir="rtl" lang="fa">
 
@@ -32,8 +32,8 @@
 
 | دستگاه | حداقل نیاز | دریافت | آفلاین |
 | --- | --- | --- | :---: |
-| 🌐 **ویندوز، مک و لینوکس** در مرورگر | کروم، اج، فایرفاکس یا سافاری با WebGL 2 | [بازی آنلاین](https://jacket.sam4.lol) | — |
-| 📱 **آیفون و آیپد** | iOS 15 به بالا | [در Safari باز کن](https://jacket.sam4.lol)، بعد Share و **Add to Home Screen** تا تمام‌صفحه شود | — |
+| 🌐 **ویندوز، مک و لینوکس** در مرورگر | کروم، اج، فایرفاکس یا سافاری با WebGL 2 | [بازی آنلاین](https://jacket-story-2.neda1.paasta.app/) | — |
+| 📱 **آیفون و آیپد** | iOS 15 به بالا | [در Safari باز کن](https://jacket-story-2.neda1.paasta.app/)، بعد Share و **Add to Home Screen** تا تمام‌صفحه شود | — |
 | 🤖 **اندروید** | اندروید ۷ به بالا | [فایل APK](https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun_2.apk) | ✅ |
 | 🪟 **ویندوز** | ویندوز ۱۰ به بالا، ۶۴ بیتی | [فایل ZIP](https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-Windows.zip) | ✅ |
 | 🎮 **PS4** | کنسولی که GoldHEN دارد | [فایل ZIP شامل pkg](https://github.com/sam1384se-sys/jacket-story/releases/latest/download/JacketOrRun-PS4-v16.zip) | ✅ |
