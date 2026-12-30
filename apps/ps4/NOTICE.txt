@@ -1,0 +1,19 @@
+Jacket or Run for PlayStation 4 (homebrew, unofficial)
+
+The game is a page. The program that shows it is OrbisWeb 1.10 by iHaiDeeZ,
+built on WPE WebKit and Mesa: https://github.com/iHaiDeeZ/OrbisWeb
+OrbisWeb is free software under the GNU GPL, version 2 or later. Its text is in
+GPL-2.0.txt beside this file. There is no warranty.
+
+Changed on 2026-12-28 for this package, all in the ready-made programs:
+  - the first page is the game inside the package, not a search engine
+  - the page fills the screen from the start, without the toolbar
+  - the notice about pages and controllers is left out
+  - data is kept in /data/Jack instead of /data/Wisp
+  - ad blocker lists, fonts the game does not use and the program that draws
+    pages without the graphics card (wisp-web.bin) are left out
+  - ICU's data has its texts in English, Persian and Arabic only
+The source of OrbisWeb 1.10 is at the address above, tag v1.10. The changes are
+the script engine.py beside this file.
+
+The code of the game is under the MIT license. Its artwork is not free to reuse.

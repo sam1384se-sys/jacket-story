@@ -1,0 +1,25 @@
+Jacket or Run | Winter house
+December 15, 2026
+
+Original project artwork
+The plates, tea glasses, teapot, samovar, kettle, stove fittings and hanging pans
+are modeled in tools/metalwork.py in Blender 5.3. The four mesh sets use baked
+ambient occlusion and vertex colors. tools/pack-metalwork.mjs produces the
+meshoptimizer-compressed metalwork.glb with glTF Transform and meshoptimizer.
+
+surfaces/loom-*.webp comes from tools/loom.py and the project's tools/textiles.py.
+The original walnut, plaster, parquet, rug and tile paintings also use textiles.py.
+surfaces/snow-*.webp comes from tools/snow_maps.py. The skies, snow paths, ice,
+brick and fir branches are generated from seeded drawing and noise functions.
+
+The interior details, art, calendar, light masks, clock, frosting, grout and effects
+are built locally in src/house.ts, dressing.ts, atmosphere.ts, hearth.ts and winter.ts.
+No third-party texture scans, HDR files, stock meshes or paid services were used
+for this environment. Original artwork is supplied as part of this project. No
+additional third-party asset licenses apply to it.
+
+Bundled runtime dependencies
+Three.js, including RoomEnvironment and the glTF loader, MIT in three.txt.
+meshoptimizer decoder, MIT in meshoptimizer.txt.
+Vazirmatn Variable used by the interface and wall lettering, SIL OFL 1.1 in
+vazirmatn.txt. Existing inspector artwork and supplied references are unchanged.

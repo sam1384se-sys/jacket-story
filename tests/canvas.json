@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "runId": "canvas",
+  "captures": [
+    {
+      "mode": "desktop",
+      "state": "active-play",
+      "report": "artifacts/canvas/desktop-active-play.json"
+    },
+    {
+      "mode": "desktop",
+      "state": "chase",
+      "report": "artifacts/canvas/desktop-chase.json"
+    },
+    {
+      "mode": "desktop",
+      "state": "alley",
+      "report": "artifacts/canvas/desktop-alley.json"
+    },
+    {
+      "mode": "mobile",
+      "state": "active-play",
+      "report": "artifacts/canvas/mobile-active-play.json"
+    },
+    {
+      "mode": "mobile",
+      "state": "chase",
+      "report": "artifacts/canvas/mobile-chase.json"
+    },
+    {
+      "mode": "mobile",
+      "state": "alley",
+      "report": "artifacts/canvas/mobile-alley.json"
+    }
+  ]
+}

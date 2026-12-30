@@ -1,0 +1,7 @@
+version: 1
+build:
+  dockerfile: Dockerfile
+runtime:
+  port: 8080
+  healthPath: /
+

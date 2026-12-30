@@ -1,0 +1,33 @@
+{
+  "name": "jacket-or-run",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:keys": "node --experimental-transform-types tests/key-paths.mjs && node tests/key-spawns.mjs",
+    "test:character": "node tests/character.mjs",
+    "profile": "node tests/perf.mjs",
+    "dev": "vite --host 127.0.0.1 --port 5188",
+    "build": "tsc && vite build --base=./",
+    "preview": "vite preview --host 127.0.0.1 --port 4188",
+    "test": "node --experimental-transform-types tests/simulation.mjs && npm run test:ai && node tests/play.mjs --idle",
+    "inspect:canvas": "node tests/canvas.mjs",
+    "verify:visual": "npm run inspect:canvas && npm test",
+    "test:ai": "node --experimental-transform-types tests/ai.mjs && node --experimental-transform-types tests/navigation.mjs",
+    "test:pursuit": "node --experimental-transform-types tests/ai-play.mjs",
+    "test:audio": "node tests/audio.mjs",
+    "test:alley": "node tests/play.mjs --win && node tests/alley-touch.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/vazirmatn": "5.3.1",
+    "three": "0.181.2"
+  },
+  "devDependencies": {
+    "@types/three": "0.181.0",
+    "playwright": "1.65.2",
+    "pngjs": "7.0.0",
+    "prettier": "^3.10.3",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}

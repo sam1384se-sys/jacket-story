@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="name">فرار از پزشکیان</string>
+  <string name="old_view">این گوشی مرورگر داخلی قدیمی دارد. یک بار «Android System WebView» یا «Google Chrome» را از فروشگاه به‌روز کن و دوباره بازی را باز کن.</string>
+  <style name="Game" parent="android:Theme.Material.NoActionBar">
+    <item name="android:windowBackground">@color/night</item>
+    <item name="android:windowFullscreen">true</item>
+    <item name="android:statusBarColor">@color/night</item>
+    <item name="android:navigationBarColor">@color/night</item>
+  </style>
+  <color name="night">#07101b</color>
+</resources>

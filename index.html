@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#07101b" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="فرار از پزشکیان" />
+    <link rel="manifest" href="./app.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/touch.png" />
+    <title>فرار از پزشکیان — Jacket or Run</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='50' font-size='51'%3E🧥%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body style="margin: 0; background: #07101b; color: #fff">
+    <canvas id="world" style="position: fixed; inset: 0; width: 100%; height: 100%"></canvas>
+    <div id="ui"></div>
+    <style>
+      #loading {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        align-content: center;
+        justify-items: center;
+        gap: 14px;
+        background: radial-gradient(ellipse at 50% 70%, #1d3342, #040e1c);
+        font:
+          700 18px 'Vazirmatn Variable',
+          Tahoma;
+        color: #ffe4b2;
+      }
+      #loading svg {
+        height: 56px;
+        width: 56px;
+        color: #ffae4d;
+        animation: thaw 1.4s ease-in-out infinite alternate;
+      }
+      @keyframes thaw {
+        from {
+          filter: drop-shadow(0 0 8px #f35416);
+          opacity: 0.7;
+        }
+        to {
+          filter: drop-shadow(0 0 22px #ffac44);
+          opacity: 1;
+        }
+      }
+    </style>
+    <div id="loading" role="status">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path
+          d="M12 1V23M2.5 6.5L21.5 17.5M2.5 17.5L21.5 6.5M9 3L12 6L15 3M9 21L12 18L15 21M3 10L7 9L6 5M21 14L17 15L18 19M3 14L7 15L6 19M21 10L17 9L18 5"
+        /></svg
+      >در حال گرم کردن خانه…
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,219 @@
+/* Players, achievements and records kept by hand. The menu needs these before the town. */
+#who {
+  width: auto;
+  min-height: 44px;
+  padding: 0 14px;
+  gap: 8px;
+  font-size: 15px;
+  border-radius: 30px;
+}
+#who span {
+  max-width: 9em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#who b {
+  color: var(--gold);
+}
+#overlay:is([data-panel='scores'], [data-panel='players'], [data-panel='den']) #panel {
+  width: min(760px, 95vw);
+  max-height: calc(calc(100 * var(--dvh)) - 16px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+}
+.feats,
+.players {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(212px, 1fr));
+  gap: 8px;
+}
+.feats > div,
+.players button {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  min-height: 58px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1px solid #95d1ff30;
+  background: #0a2032;
+  text-align: right;
+  font-weight: 740;
+}
+.feats > div:not(.got) {
+  color: #a9bcc8;
+}
+.feats .got {
+  border-color: #ffc46699;
+  background: linear-gradient(140deg, #38270f, #0a2032 70%);
+}
+.feats svg,
+.players svg {
+  flex: none;
+  color: var(--gold);
+  font-size: 22px;
+}
+.feats > div:not(.got) svg {
+  color: #6f8796;
+}
+.feats span {
+  flex: 1;
+}
+.feats small,
+.players small,
+.disc small {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.feats i {
+  display: block;
+  height: 5px;
+  margin-top: 4px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #d7eaff24;
+}
+.feats em {
+  display: block;
+  height: 100%;
+  background: var(--gold);
+}
+.players .now {
+  border-color: var(--gold);
+}
+.naming {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1.4fr;
+  gap: 8px;
+  margin: 14px 0 6px;
+}
+.naming input {
+  min-width: 0;
+  min-height: 46px;
+  padding: 0 14px;
+  border: 1px solid #fdd28670;
+  border-radius: 10px;
+  background: #061525;
+  color: var(--cream);
+  font: 600 16px 'Vazirmatn Variable', Tahoma;
+  user-select: text;
+  -webkit-user-select: text;
+}
+.naming button {
+  margin: 0;
+  width: auto;
+  min-height: 46px;
+  height: auto;
+  padding: 0 10px;
+  font-size: 14px;
+}
+.discs {
+  display: grid;
+  gap: 8px;
+}
+.disc {
+  display: grid;
+  grid-template-columns: 50px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 12px;
+  border-radius: 12px;
+  border: 1px solid #95d1ff30;
+  background: #0a2032;
+  text-align: right;
+  font-weight: 760;
+}
+.disc.full {
+  border-color: #ffc46680;
+}
+.disc > div {
+  display: flex;
+  gap: 7px;
+}
+.disc button {
+  width: auto;
+  min-height: 42px;
+  height: auto;
+  margin: 0;
+  padding: 0 12px;
+  font-size: 14px;
+}
+.disc .sure {
+  background: #b8481f;
+}
+.vinyl {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, #0a0d12 5%, #54606b 6% 33%, #0000 34%),
+    repeating-radial-gradient(circle, #10141b 0 1.5px, #1e2530 1.5px 3px);
+  opacity: 0.55;
+}
+.full .vinyl {
+  opacity: 1;
+  background:
+    conic-gradient(from 20deg, #fff0 0 8%, #ffffff30 12%, #fff0 17% 58%, #ffffff30 62%, #fff0 67%),
+    radial-gradient(circle, #0a0d12 5%, #b8392e 6% 33%, #0000 34%),
+    repeating-radial-gradient(circle, #10141b 0 1.5px, #1e2530 1.5px 3px);
+  animation: turn 1.8s linear infinite;
+}
+@keyframes turn {
+  to {
+    transform: rotate(1turn);
+  }
+}
+@media (orientation: portrait) {
+  .naming {
+    grid-template-columns: 1fr;
+  }
+  .disc {
+    grid-template-columns: 42px 1fr;
+  }
+  .disc > div {
+    grid-column: 1 / -1;
+  }
+  .disc button {
+    flex: 1;
+  }
+}
+/* The four cups */
+.trophy {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  --cup: #6f8796;
+  background: radial-gradient(circle at 34% 28%, color-mix(in srgb, var(--cup) 42%, #0a2032), #0a2032 74%);
+  box-shadow: inset 0 0 0 1.5px var(--cup);
+}
+.trophy.bronze {
+  --cup: #d08a55;
+}
+.trophy.silver {
+  --cup: #cfd9e2;
+}
+.trophy.gold {
+  --cup: #ffc74d;
+}
+.trophy.platinum {
+  --cup: #9fe3ff;
+}
+:is(.feats, #toast, .cups) .trophy svg {
+  color: var(--cup);
+}
+.cups {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 20px;
+}
+.cups span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}

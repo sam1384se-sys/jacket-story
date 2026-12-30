@@ -1,0 +1,87 @@
+diff --git a/LibOrbisPkg.Core/LibOrbisPkg.Core.csproj b/LibOrbisPkg.Core/LibOrbisPkg.Core.csproj
+index 5f0fe49..7682ab6 100644
+--- a/LibOrbisPkg.Core/LibOrbisPkg.Core.csproj
++++ b/LibOrbisPkg.Core/LibOrbisPkg.Core.csproj
+@@ -1,7 +1,7 @@
+ ﻿<Project Sdk="Microsoft.NET.Sdk">
+ 
+   <PropertyGroup>
+-    <TargetFramework>netcoreapp3.0</TargetFramework>
++    <TargetFramework>net8.0</TargetFramework>
+     <RootNamespace>LibOrbisPkg</RootNamespace>
+     <LangVersion>7.3</LangVersion>
+     <Platforms>AnyCPU</Platforms>
+diff --git a/LibOrbisPkg/PFS/FSTree.cs b/LibOrbisPkg/PFS/FSTree.cs
+index ad25f8a..e2e62db 100644
+--- a/LibOrbisPkg/PFS/FSTree.cs
++++ b/LibOrbisPkg/PFS/FSTree.cs
+@@ -154,6 +154,16 @@ namespace LibOrbisPkg.PFS
+     /// <param name="b">the PfsBuilder that this file represents</param>
+     public FSFile(PfsBuilder b)
+     {
++      // An inner image that was compressed beforehand (apps/ps4/squeeze.py)
++      if (Environment.GetEnvironmentVariable("INNER_PFSC") is string packed && packed != "")
++      {
++        Write = s => { using (var f = File.OpenRead(packed)) f.CopyTo(s); };
++        Size = new FileInfo(packed).Length;
++        _compressedSize = b.CalculatePfsSize();
++        name = "pfs_image.dat";
++        Compress = true;
++        return;
++      }
+       var pfsc = new PFSCWriter(b.CalculatePfsSize());
+       Write = s =>
+       {
+diff --git a/LibOrbisPkg/PFS/PFSCReader.cs b/LibOrbisPkg/PFS/PFSCReader.cs
+index 12c6c1b..aaa35bc 100644
+--- a/LibOrbisPkg/PFS/PFSCReader.cs
++++ b/LibOrbisPkg/PFS/PFSCReader.cs
+@@ -84,7 +84,8 @@ namespace LibOrbisPkg.PFS
+         using (var bufStream = new MemoryStream(sectorBuf))
+         using (var ds = new DeflateStream(bufStream, CompressionMode.Decompress))
+         {
+-          ds.Read(output, 0, hdr.BlockSz);
++          // One read may return only a part of the block
++          for (int got = 0, n; got < hdr.BlockSz && (n = ds.Read(output, got, hdr.BlockSz - got)) > 0; got += n) { }
+         }
+       }
+     }
+diff --git a/PkgTool.Core/PkgTool.Core.csproj b/PkgTool.Core/PkgTool.Core.csproj
+index 10e4e0b..147a94f 100644
+--- a/PkgTool.Core/PkgTool.Core.csproj
++++ b/PkgTool.Core/PkgTool.Core.csproj
+@@ -2,7 +2,7 @@
+ 
+   <PropertyGroup>
+     <OutputType>Exe</OutputType>
+-    <TargetFramework>netcoreapp3.0</TargetFramework>
++    <TargetFramework>net8.0</TargetFramework>
+     <StartupObject>PkgTool.Program</StartupObject>
+     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+diff --git a/PkgTool/Program.cs b/PkgTool/Program.cs
+index 7068d7c..4596685 100644
+--- a/PkgTool/Program.cs
++++ b/PkgTool/Program.cs
+@@ -34,7 +34,11 @@ namespace PkgTool
+           var props = PfsProperties.MakeInnerPFSProps(PkgProperties.FromGp4(
+               Gp4Project.ReadFrom(File.OpenRead(proj)),
+               Path.GetDirectoryName(proj)));
+-          new PfsBuilder(props, Console.WriteLine).WriteImage(outFile);
++          var inner = new PfsBuilder(props, Console.WriteLine);
++          inner.WriteImage(outFile);
++          // Without this the end of a small last file stays in the stream's buffer
++          outFile.SetLength(inner.CalculatePfsSize());
++          outFile.Dispose();
+         }),
+       Verb.Create(
+         "pfs_buildouter",
+@@ -172,7 +176,7 @@ namespace PkgTool
+               while (size - wrote > buf.Length)
+               {
+                 const int parallelSlice = 0x100000;
+-                Parallel.For(0, buf.Length / parallelSlice - 1, idx => {
++                Parallel.For(0, buf.Length / parallelSlice, idx => {
+                   int offset = idx * parallelSlice;
+                   d.Read(wrote + offset, buf, offset, parallelSlice);
+                 });
